@@ -11,7 +11,7 @@ import Tasks from './Task'
 import Team from './Team'
 const router = createBrowserRouter([
   {
-    path: "/login",
+    path: "/",
     element: <Login />
   },
   {
